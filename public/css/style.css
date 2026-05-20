@@ -1,0 +1,17 @@
+body {
+    background-color: #fcfcfc;
+    color: rgb(165, 7, 7);
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: crimson;
+}
+.logo {
+    width: 120px;
+    display: flex;
+    
+
+
+}
